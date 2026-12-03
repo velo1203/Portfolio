@@ -4,6 +4,8 @@ import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
 import { DATA } from "@/data/resume";
 import ContactSection from "@/components/section/contact-section";
 import AwardsSection from "@/components/section/awards-section";
+import WorkSection from "@/components/section/work-section";
+import { ProjectCard } from "@/components/project-card";
 import { ArrowUpRight } from "lucide-react";
 
 const BLUR_FADE_DELAY = 0.04;
@@ -33,6 +35,42 @@ export default function Page() {
                 <AvatarFallback>{DATA.initials}</AvatarFallback>
               </Avatar>
             </BlurFade>
+          </div>
+        </div>
+      </section>
+      <section id="work">
+        <div className="flex min-h-0 flex-col gap-y-6">
+          <BlurFade delay={BLUR_FADE_DELAY * 3}>
+            <h2 className="text-xl font-bold">{DATA.labels.work}</h2>
+          </BlurFade>
+          <BlurFade delay={BLUR_FADE_DELAY * 4}>
+            <WorkSection />
+          </BlurFade>
+        </div>
+      </section>
+      <section id="projects">
+        <div className="flex min-h-0 flex-col gap-y-6">
+          <BlurFade delay={BLUR_FADE_DELAY * 5}>
+            <h2 className="text-xl font-bold">{DATA.labels.projects}</h2>
+          </BlurFade>
+          <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 auto-rows-fr">
+            {DATA.projects.map((project, id) => (
+              <BlurFade
+                key={project.title}
+                delay={BLUR_FADE_DELAY * 6 + id * 0.05}
+                className="h-full"
+              >
+                <ProjectCard
+                  title={project.title}
+                  href={project.href}
+                  status={project.status}
+                  description={project.description}
+                  tags={project.technologies}
+                  image={project.image}
+                  linkLabel={DATA.labels.website}
+                />
+              </BlurFade>
+            ))}
           </div>
         </div>
       </section>
