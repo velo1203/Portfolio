@@ -65,6 +65,11 @@ export default function Page() {
               </BlurFade>
             ))}
           </div>
+          <BlurFade delay={BLUR_FADE_DELAY * 7}>
+            <p className="text-sm text-muted-foreground">
+              {DATA.labels.moreProjects}
+            </p>
+          </BlurFade>
         </div>
       </section>
       <section id="awards">

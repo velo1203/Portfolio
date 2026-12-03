@@ -107,6 +107,7 @@ export const DATA = {
   labels: {
     work: "경력",
     projects: "대표 프로젝트",
+    moreProjects: "그 외 프로젝트 120개 이상 진행",
     website: "웹사이트",
     awards: "수상",
     skills: "기술",
