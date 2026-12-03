@@ -44,7 +44,12 @@ export default function Page() {
       <section id="projects">
         <div className="flex min-h-0 flex-col gap-y-6">
           <BlurFade delay={BLUR_FADE_DELAY * 5}>
-            <h2 className="text-xl font-bold">{DATA.labels.projects}</h2>
+            <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
+              <h2 className="text-xl font-bold">{DATA.labels.projects}</h2>
+              <span className="text-lg font-medium text-muted-foreground">
+                {DATA.labels.moreProjects}
+              </span>
+            </div>
           </BlurFade>
           <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 auto-rows-fr">
             {DATA.projects.map((project, id) => (
@@ -65,11 +70,6 @@ export default function Page() {
               </BlurFade>
             ))}
           </div>
-          <BlurFade delay={BLUR_FADE_DELAY * 7}>
-            <p className="text-sm text-muted-foreground">
-              {DATA.labels.moreProjects}
-            </p>
-          </BlurFade>
         </div>
       </section>
       <section id="awards">
