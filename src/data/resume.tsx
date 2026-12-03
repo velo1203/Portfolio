@@ -12,20 +12,17 @@ export const DATA = {
   appleIcon: "/apple-icon.png",
   ogImage: "/og/cover.png",
 
-  // logoUrl이 "devho"면 devho 로고 아이콘, 비어 있으면 이름 첫 글자를 원 안에 그린다.
   work: [
     {
       company: "devho studio",
       title: "대표",
       period: "현재",
-      logoUrl: "devho",
       description: "방치형 게임 드릴 키우기를 운영합니다.",
     },
     {
       company: "AXI",
       title: "데스크톱 프로그램 개발",
       period: "2026",
-      logoUrl: "",
       badge: "외주",
       description:
         "Oracle 데이터베이스를 업그레이드하거나 이전하기 전에 실제로 실행됐던 SQL을 수집해 새 환경에서 다시 실행합니다. DBA와 SQL 튜너가 실행 계획과 수행 시간의 변화를 비교할 수 있습니다.",
@@ -34,7 +31,6 @@ export const DATA = {
       company: "헬스 랜딩페이지",
       title: "랜딩페이지 제작",
       period: "2025",
-      logoUrl: "",
       badge: "외주",
       description: "운동을 주제로 한 랜딩페이지를 제작했습니다.",
     },
@@ -42,7 +38,6 @@ export const DATA = {
       company: "코딩 학습 LMS",
       title: "LMS 구축",
       period: "2023",
-      logoUrl: "",
       badge: "외주",
       description: "외주로 코딩 학습용 LMS를 구축했습니다.",
     },

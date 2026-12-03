@@ -1,4 +1,3 @@
-/* eslint-disable @next/next/no-img-element */
 "use client";
 import {
   Accordion,
@@ -6,85 +5,70 @@ import {
   AccordionItem,
   AccordionTrigger,
 } from "@/components/ui/accordion";
+import { Timeline, TimelineConnectItem, TimelineItem } from "@/components/timeline";
+import { Badge } from "@/components/ui/badge";
 import { DATA } from "@/data/resume";
 import { ChevronDown, ChevronRight } from "lucide-react";
 import { cn } from "@/lib/utils";
-import { LogoIcon } from "@/components/logo";
-import { Badge } from "@/components/ui/badge";
 
-function Logo({ src, name }: { src: string; name: string }) {
-  const ring = "size-8 md:size-10 border rounded-full shadow ring-2 ring-border flex-none overflow-hidden";
-  if (src === "devho") {
-    return <LogoIcon className={cn(ring, "border-0")} />;
-  }
-  if (src) {
-    return <img src={src} alt="" className={cn(ring, "object-cover")} />;
-  }
-  return (
-    <div
-      aria-hidden
-      className={cn(ring, "bg-muted flex items-center justify-center text-sm font-semibold text-muted-foreground")}
-    >
-      {name.slice(0, 1)}
-    </div>
-  );
-}
-
+// 수상 목록과 같은 세로선 모양. 줄을 누르면 설명이 펼쳐진다.
 export default function WorkSection() {
   return (
-    <Accordion type="single" collapsible className="w-full grid gap-6">
-      {DATA.work.map((work) => (
-        <AccordionItem
-          key={work.company}
-          value={work.company}
-          className="w-full border-b-0 grid gap-2"
-        >
-          <AccordionTrigger className="hover:no-underline p-0 cursor-pointer transition-colors rounded-none group [&>svg]:hidden">
-            <div className="flex items-center gap-x-3 justify-between w-full text-left">
-              <div className="flex items-center gap-x-3 flex-1 min-w-0">
-                <Logo src={work.logoUrl} name={work.company} />
-                <div className="flex-1 min-w-0 gap-1 flex flex-col">
-                  <div className="font-semibold leading-none flex items-center gap-2">
-                    {work.company}
-                    {"badge" in work && (
-                      <Badge
-                        variant="outline"
-                        className="h-5 px-1.5 text-[11px] font-medium text-muted-foreground"
-                      >
-                        {work.badge}
-                      </Badge>
-                    )}
-                    <span className="relative inline-flex items-center w-3.5 h-3.5">
-                      <ChevronRight
-                        className={cn(
-                          "absolute h-3.5 w-3.5 shrink-0 text-muted-foreground stroke-2 transition-all duration-300 ease-out",
-                          "translate-x-0 opacity-0",
-                          "group-hover:translate-x-1 group-hover:opacity-100",
-                          "group-data-[state=open]:opacity-0 group-data-[state=open]:translate-x-0"
-                        )}
-                      />
-                      <ChevronDown
-                        className={cn(
-                          "absolute h-3.5 w-3.5 shrink-0 text-muted-foreground stroke-2 transition-all duration-200",
-                          "opacity-0 rotate-0",
-                          "group-data-[state=open]:opacity-100 group-data-[state=open]:rotate-180"
-                        )}
-                      />
+    <Accordion type="single" collapsible className="w-full">
+      <Timeline className="p-0 pt-2">
+        {DATA.work.map((work) => (
+          <AccordionItem key={work.company} value={work.company} className="border-b-0">
+            <TimelineItem className="w-full flex items-start justify-between gap-6">
+              <TimelineConnectItem className="flex items-start justify-center">
+                <div className="size-3 mt-1 bg-card z-10 shrink-0 rounded-full border ring-4 ring-background" />
+              </TimelineConnectItem>
+              <div className="flex flex-1 flex-col gap-2 min-w-0">
+                <AccordionTrigger className="hover:no-underline p-0 cursor-pointer rounded-none group/trigger [&>svg]:hidden">
+                  <div className="flex flex-col gap-1.5 text-left">
+                    <span className="text-xs tabular-nums text-muted-foreground">
+                      {work.period}
+                    </span>
+                    <span className="font-semibold leading-snug flex items-center gap-2">
+                      {work.company}
+                      {"badge" in work && (
+                        <Badge
+                          variant="outline"
+                          className="h-5 px-1.5 text-[11px] font-medium text-muted-foreground"
+                        >
+                          {work.badge}
+                        </Badge>
+                      )}
+                      <span className="relative inline-flex items-center w-3.5 h-3.5">
+                        <ChevronRight
+                          className={cn(
+                            "absolute h-3.5 w-3.5 shrink-0 text-muted-foreground stroke-2 transition-all duration-300 ease-out",
+                            "translate-x-0 opacity-0",
+                            "group-hover/trigger:translate-x-1 group-hover/trigger:opacity-100",
+                            "group-data-[state=open]/trigger:opacity-0 group-data-[state=open]/trigger:translate-x-0"
+                          )}
+                        />
+                        <ChevronDown
+                          className={cn(
+                            "absolute h-3.5 w-3.5 shrink-0 text-muted-foreground stroke-2 transition-all duration-200",
+                            "opacity-0 rotate-0",
+                            "group-data-[state=open]/trigger:opacity-100 group-data-[state=open]/trigger:rotate-180"
+                          )}
+                        />
+                      </span>
+                    </span>
+                    <span className="text-sm font-normal text-muted-foreground">
+                      {work.title}
                     </span>
                   </div>
-                  <div className="text-sm text-muted-foreground">{work.title}</div>
-                </div>
+                </AccordionTrigger>
+                <AccordionContent className="p-0 text-xs sm:text-sm text-muted-foreground leading-relaxed">
+                  {work.description}
+                </AccordionContent>
               </div>
-              <div className="text-xs tabular-nums text-muted-foreground text-right flex-none">
-                {work.period}
-              </div>
-            </div>
-          </AccordionTrigger>
-          <AccordionContent className="p-0 ml-11 md:ml-13 text-xs sm:text-sm text-muted-foreground leading-relaxed">
-            {work.description}
-          </AccordionContent>
-        </AccordionItem>
-      ))}
+            </TimelineItem>
+          </AccordionItem>
+        ))}
+      </Timeline>
     </Accordion>
   );
 }
