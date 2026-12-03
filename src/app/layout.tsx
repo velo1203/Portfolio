@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(DATA.url),
   title: DATA.title,
   description: DATA.description,
-  icons: { icon: DATA.avatarUrl },
+  icons: { icon: DATA.icon, apple: DATA.appleIcon },
   openGraph: {
     title: DATA.title,
     description: DATA.description,

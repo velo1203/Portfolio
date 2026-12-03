@@ -1,6 +1,6 @@
 import BlurFade from "@/components/magicui/blur-fade";
 import BlurFadeText from "@/components/magicui/blur-fade-text";
-import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
+import { Logo } from "@/components/logo";
 import { DATA } from "@/data/resume";
 import ContactSection from "@/components/section/contact-section";
 import AwardsSection from "@/components/section/awards-section";
@@ -30,10 +30,10 @@ export default function Page() {
               />
             </div>
             <BlurFade delay={BLUR_FADE_DELAY} className="order-1 md:order-2">
-              <Avatar className="size-24 md:size-32 border rounded-full shadow-lg ring-4 ring-muted">
-                <AvatarImage alt={DATA.name} src={DATA.avatarUrl} />
-                <AvatarFallback>{DATA.initials}</AvatarFallback>
-              </Avatar>
+              <Logo
+                title={DATA.brand}
+                className="size-24 md:size-32 rounded-[16%] shadow-lg ring-4 ring-muted"
+              />
             </BlurFade>
           </div>
         </div>

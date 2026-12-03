@@ -9,9 +9,13 @@ import {
 import { DATA } from "@/data/resume";
 import { ChevronDown, ChevronRight } from "lucide-react";
 import { cn } from "@/lib/utils";
+import { LogoIcon } from "@/components/logo";
 
 function Logo({ src, name }: { src: string; name: string }) {
   const ring = "size-8 md:size-10 border rounded-full shadow ring-2 ring-border flex-none overflow-hidden";
+  if (src === "devho") {
+    return <LogoIcon className={cn(ring, "border-0")} />;
+  }
   if (src) {
     return <img src={src} alt="" className={cn(ring, "object-cover")} />;
   }

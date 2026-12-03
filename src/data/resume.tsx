@@ -4,21 +4,22 @@ import { ArrowUpIcon } from "lucide-react";
 // 페이지에 나오는 내용은 전부 여기서 고친다.
 export const DATA = {
   name: "심호성",
-  initials: "H",
+  brand: "devho studio",
   url: "https://devho.net",
   title: "심호성 · Portfolio",
   greeting: "안녕하세요 심호성입니다",
   description: "고등학교에 다니며 드릴 키우기를 운영합니다",
-  avatarUrl: "/devho.png",
+  icon: "/icon.svg",
+  appleIcon: "/apple-icon.png",
   ogImage: "/og/cover.png",
 
-  // logo가 없으면 이름 첫 글자를 원 안에 그린다.
+  // logoUrl이 "devho"면 devho 로고 아이콘, 비어 있으면 이름 첫 글자를 원 안에 그린다.
   work: [
     {
       company: "devho studio",
       title: "대표",
       period: "현재",
-      logoUrl: "/devho.png",
+      logoUrl: "devho",
       description: "방치형 게임 드릴 키우기를 운영합니다.",
     },
     {
