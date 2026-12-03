@@ -4,11 +4,10 @@ import { ArrowUpIcon } from "lucide-react";
 // 페이지에 나오는 내용은 전부 여기서 고친다.
 export const DATA = {
   name: "심호성",
-  brand: "devho studio",
   url: "https://devho.net",
   title: "심호성 · Portfolio",
   greeting: "안녕하세요 심호성입니다",
-  description: "고등학교에 다니며 드릴 키우기를 운영합니다",
+  description: "AI 이전부터 직접 코딩해 온 경험에 AI를 더해 완성도 높은 서비스를 빠르게 만듭니다",
   icon: "/icon.svg",
   appleIcon: "/apple-icon.png",
   ogImage: "/og/cover.png",
