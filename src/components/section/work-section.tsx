@@ -10,6 +10,7 @@ import { DATA } from "@/data/resume";
 import { ChevronDown, ChevronRight } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { LogoIcon } from "@/components/logo";
+import { Badge } from "@/components/ui/badge";
 
 function Logo({ src, name }: { src: string; name: string }) {
   const ring = "size-8 md:size-10 border rounded-full shadow ring-2 ring-border flex-none overflow-hidden";
@@ -45,6 +46,14 @@ export default function WorkSection() {
                 <div className="flex-1 min-w-0 gap-1 flex flex-col">
                   <div className="font-semibold leading-none flex items-center gap-2">
                     {work.company}
+                    {"badge" in work && (
+                      <Badge
+                        variant="outline"
+                        className="h-5 px-1.5 text-[11px] font-medium text-muted-foreground"
+                      >
+                        {work.badge}
+                      </Badge>
+                    )}
                     <span className="relative inline-flex items-center w-3.5 h-3.5">
                       <ChevronRight
                         className={cn(
@@ -72,18 +81,7 @@ export default function WorkSection() {
             </div>
           </AccordionTrigger>
           <AccordionContent className="p-0 ml-11 md:ml-13 text-xs sm:text-sm text-muted-foreground leading-relaxed">
-            {"items" in work ? (
-              <ul className="grid gap-1.5">
-                {work.items.map((item) => (
-                  <li key={item.year + item.text} className="flex gap-3">
-                    <span className="tabular-nums flex-none">{item.year}</span>
-                    <span>{item.text}</span>
-                  </li>
-                ))}
-              </ul>
-            ) : (
-              work.description
-            )}
+            {work.description}
           </AccordionContent>
         </AccordionItem>
       ))}
