@@ -22,26 +22,15 @@ export const DATA = {
       description: "방치형 게임 드릴 키우기를 운영합니다.",
     },
     {
-      company: "AXI",
-      title: "데스크톱 프로그램 개발",
-      period: "2026",
+      company: "외주 작업",
+      title: "웹 및 데스크톱 개발",
+      period: "2023 - 2026",
       logoUrl: "",
-      description:
-        "Oracle 데이터베이스를 업그레이드하거나 이전하기 전에 실제로 실행됐던 SQL을 수집해 새 환경에서 다시 실행합니다. DBA와 SQL 튜너가 실행 계획과 수행 시간의 변화를 비교할 수 있습니다.",
-    },
-    {
-      company: "헬스 랜딩페이지",
-      title: "랜딩페이지 제작",
-      period: "2025",
-      logoUrl: "",
-      description: "운동을 주제로 한 랜딩페이지를 제작했습니다.",
-    },
-    {
-      company: "코딩 학습 LMS",
-      title: "LMS 구축",
-      period: "2023",
-      logoUrl: "",
-      description: "외주로 코딩 학습용 LMS를 구축했습니다.",
+      items: [
+        { year: "2026", text: "Oracle SQL 재실행과 성능 비교 도구 AXI 개발" },
+        { year: "2025", text: "운동 관련 랜딩페이지 제작" },
+        { year: "2023", text: "코딩 학습 LMS 구축" },
+      ],
     },
   ],
 

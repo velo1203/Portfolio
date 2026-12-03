@@ -72,7 +72,18 @@ export default function WorkSection() {
             </div>
           </AccordionTrigger>
           <AccordionContent className="p-0 ml-11 md:ml-13 text-xs sm:text-sm text-muted-foreground leading-relaxed">
-            {work.description}
+            {"items" in work ? (
+              <ul className="grid gap-1.5">
+                {work.items.map((item) => (
+                  <li key={item.year + item.text} className="flex gap-3">
+                    <span className="tabular-nums flex-none">{item.year}</span>
+                    <span>{item.text}</span>
+                  </li>
+                ))}
+              </ul>
+            ) : (
+              work.description
+            )}
           </AccordionContent>
         </AccordionItem>
       ))}
