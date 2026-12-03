@@ -1,7 +1,6 @@
 import BlurFade from "@/components/magicui/blur-fade";
 import BlurFadeText from "@/components/magicui/blur-fade-text";
 import { DATA } from "@/data/resume";
-import ContactSection from "@/components/section/contact-section";
 import AwardsSection from "@/components/section/awards-section";
 import WorkSection from "@/components/section/work-section";
 import { ProjectCard } from "@/components/project-card";
@@ -141,11 +140,6 @@ export default function Page() {
             ))}
           </div>
         </div>
-      </section>
-      <section id="contact">
-        <BlurFade delay={BLUR_FADE_DELAY * 10}>
-          <ContactSection />
-        </BlurFade>
       </section>
     </main>
   );
