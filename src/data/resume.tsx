@@ -63,6 +63,43 @@ export const DATA = {
       technologies: ["Rust", "Tauri", "React", "TypeScript", "Oracle"],
       image: "/projects/axi.jpg",
     },
+    {
+      title: "BASSI(빠시)",
+      href: "https://bassi.gg",
+      status: "운영 중",
+      description:
+        "자원을 모아 무기와 요새를 만들고 팀원과 함께 좀비로부터 넥서스를 지키는 브라우저 게임입니다.",
+      technologies: ["Three.js", "TypeScript", "Go"],
+      image: "/projects/bassi.jpg",
+    },
+    {
+      title: "버그헌터",
+      href: "",
+      status: "내부 운영 중",
+      description:
+        "여러 Claude 에이전트가 사내 데스크톱 앱 코드를 분석하고 버그를 자동으로 재현하고 수정합니다.",
+      technologies: ["Claude Code", "Node.js", "Go", "React", "PostgreSQL"],
+      image: "/projects/bughunter.jpg",
+    },
+    {
+      title: "PPT 리모컨",
+      href: "https://pptremote.devho.net",
+      status: "2인 공동 개발",
+      description:
+        "같은 와이파이에서 휴대폰이나 스마트워치로 PC 슬라이드를 넘기는 앱으로, 기획과 프론트엔드 개발을 담당했습니다.",
+      technologies: ["Kotlin", "Swift", "C#"],
+      image: "/projects/pptremote.png",
+    },
+    {
+      title: "열 손가락 타법 연습기",
+      href: "https://docs.google.com/document/d/1Ah88j3vgUG9Fk0FduQ-oPLHlKJruBZTWOFeWRuv68d8/edit?usp=sharing",
+      status: "2022년 중3",
+      description:
+        "웹캠으로 손가락 끝의 움직임을 추적해 올바른 손가락으로 키를 눌렀는지 알려 주는 프로그램입니다.",
+      technologies: ["Python", "OpenCV", "MediaPipe"],
+      image: "/projects/typing-report.jpg",
+      linkLabel: "보고서",
+    },
   ],
 
   // icon은 public/icon/tech/<icon>.svg

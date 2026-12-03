@@ -64,7 +64,7 @@ export default function Page() {
                   description={project.description}
                   tags={project.technologies}
                   image={project.image}
-                  linkLabel={DATA.labels.website}
+                  linkLabel={"linkLabel" in project ? project.linkLabel : DATA.labels.website}
                 />
               </BlurFade>
             ))}
