@@ -27,9 +27,9 @@ export function ProjectCard({
 }: Props) {
   // 이미지가 없으면 제목을 크게 그린 면으로 채운다.
   const cover = image ? (
-    <img src={image} alt="" className="w-full h-48 object-cover object-top" />
+    <img src={image} alt="" className="w-full aspect-[2/1] object-cover object-left-top" />
   ) : (
-    <div className="relative w-full h-48 bg-muted flex items-center justify-center overflow-hidden">
+    <div className="relative w-full aspect-[2/1] bg-muted flex items-center justify-center overflow-hidden">
       <span className="text-3xl font-semibold tracking-tighter text-foreground/80">
         {title}
       </span>

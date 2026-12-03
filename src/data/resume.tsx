@@ -8,7 +8,7 @@ export const DATA = {
   url: "https://devho.net",
   title: "심호성 · Portfolio",
   greeting: "안녕하세요 심호성입니다",
-  description: "드릴 키우기를 운영하고 배구 팀 서비스를 개발합니다",
+  description: "고등학교에 다니며 드릴 키우기를 운영합니다",
   avatarUrl: "/devho.png",
   ogImage: "/og/cover.png",
 
@@ -20,14 +20,6 @@ export const DATA = {
       period: "현재",
       logoUrl: "/devho.png",
       description: "방치형 게임 드릴 키우기를 운영합니다.",
-    },
-    {
-      company: "AAV TACTICS",
-      title: "공동대표",
-      period: "현재",
-      logoUrl: "",
-      description:
-        "배구 동호회, 클럽, 학교 팀을 위한 영상 분석과 팀 운영 서비스를 개발합니다.",
     },
     {
       company: "AXI",
@@ -62,7 +54,7 @@ export const DATA = {
       description:
         "탭으로 땅을 파고, 엔진을 달면 페이지를 닫아도 계속 파는 픽셀아트 방치형 게임입니다.",
       technologies: ["Go", "React", "TypeScript", "PostgreSQL"],
-      image: "/projects/growdrill.jpg",
+      image: "/projects/growdrill.png",
     },
     {
       title: "AXI",
@@ -71,16 +63,7 @@ export const DATA = {
       description:
         "Oracle 데이터베이스 이전이나 업그레이드 전, SQL을 재실행해 실행 계획과 수행 시간을 비교합니다.",
       technologies: ["Rust", "Tauri", "React", "TypeScript", "Oracle"],
-      image: "",
-    },
-    {
-      title: "AAV TACTICS",
-      href: "",
-      status: "개발 중",
-      description:
-        "배구 동호회, 클럽, 학교 팀을 위한 영상 분석과 팀 운영 서비스입니다.",
-      technologies: ["Go", "React", "TypeScript", "PostgreSQL"],
-      image: "",
+      image: "/projects/axi.jpg",
     },
   ],
 
