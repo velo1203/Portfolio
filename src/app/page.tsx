@@ -41,7 +41,7 @@ export default function Page() {
         </div>
       </section>
       <section id="projects">
-        <div className="flex min-h-0 flex-col gap-y-6 lg:relative lg:left-1/2 lg:w-[64rem] lg:max-w-[calc(100vw-3rem)] lg:-translate-x-1/2">
+        <div className="flex min-h-0 flex-col gap-y-6">
           <BlurFade delay={BLUR_FADE_DELAY * 5}>
             <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
               <h2 className="text-xl font-bold">{DATA.labels.projects}</h2>
@@ -50,7 +50,7 @@ export default function Page() {
               </span>
             </div>
           </BlurFade>
-          <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3 auto-rows-fr">
+          <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 auto-rows-fr">
             {DATA.projects.map((project, id) => (
               <BlurFade
                 key={project.title}
