@@ -4,6 +4,12 @@ import { Icons } from "@/components/icons";
 import { cn } from "@/lib/utils";
 import { ArrowUpRight } from "lucide-react";
 
+export interface ProjectLink {
+  label: string;
+  href: string;
+  icon: "globe" | "apple" | "googlePlay";
+}
+
 interface Props {
   title: string;
   href: string;
@@ -12,6 +18,7 @@ interface Props {
   tags: readonly string[];
   image: string;
   linkLabel: string;
+  links?: readonly ProjectLink[];
   className?: string;
 }
 
@@ -23,8 +30,12 @@ export function ProjectCard({
   tags,
   image,
   linkLabel,
+  links,
   className,
 }: Props) {
+  const badges: readonly ProjectLink[] =
+    links ?? (href ? [{ label: linkLabel, href, icon: "globe" }] : []);
+
   // 이미지가 없으면 제목을 크게 그린 면으로 채운다.
   const cover = image ? (
     <img src={image} alt="" className="w-full aspect-[2/1] object-cover object-left-top" />
@@ -52,18 +63,28 @@ export function ProjectCard({
         ) : (
           cover
         )}
-        {href && (
-          <a
-            href={href}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="absolute top-2 right-2"
-          >
-            <Badge className="flex items-center gap-1.5 text-xs bg-black text-white hover:bg-black/90">
-              <Icons.globe className="size-3" />
-              {linkLabel}
-            </Badge>
-          </a>
+        {badges.length > 0 && (
+          <div className="absolute top-2 right-2 flex flex-wrap justify-end gap-1.5">
+            {badges.map((link) => {
+              const Icon = Icons[link.icon];
+              return (
+                <a
+                  key={link.href}
+                  href={link.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label={`${title} ${link.label}`}
+                  title={links ? link.label : undefined}
+                >
+                  <Badge className="flex items-center gap-1.5 text-xs bg-black text-white hover:bg-black/90">
+                    <Icon className="size-3" />
+                    {/* 링크가 여럿이면 그림 제목을 가리지 않게 아이콘만 둔다. */}
+                    {!links && link.label}
+                  </Badge>
+                </a>
+              );
+            })}
+          </div>
         )}
       </div>
       <div className="p-6 flex flex-col gap-3 flex-1">

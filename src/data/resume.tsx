@@ -48,6 +48,16 @@ export const DATA = {
     {
       title: "드릴 키우기",
       href: "https://growdrill.app",
+      // 여러 곳으로 가는 프로젝트는 links에 적는다. 카드 위쪽에 차례대로 나온다.
+      links: [
+        {
+          label: "Google Play",
+          href: "https://play.google.com/store/apps/details?id=net.devho.drill",
+          icon: "googlePlay",
+        },
+        { label: "App Store", href: "https://apps.apple.com/app/id6837326748", icon: "apple" },
+        { label: "웹", href: "https://growdrill.app", icon: "globe" },
+      ],
       status: "운영 중",
       description:
         "탭으로 땅을 파고, 엔진을 달면 페이지를 닫아도 계속 파는 픽셀아트 방치형 게임입니다.",
