@@ -17,7 +17,7 @@ export const DATA = {
       company: "devho studio",
       title: "대표",
       period: "현재",
-      description: "방치형 게임 드릴 키우기를 운영합니다.",
+      description: "드릴 키우기를 운영하며 첫 결제 후 12일 만에 누적 매출 100만 원을 넘겼습니다.",
     },
     {
       company: "AXI",
@@ -60,7 +60,7 @@ export const DATA = {
       ],
       status: "운영 중",
       description:
-        "탭으로 땅을 파고, 엔진을 달면 페이지를 닫아도 계속 파는 픽셀아트 방치형 게임입니다.",
+        "탭으로 땅을 파고 엔진을 달면 페이지를 닫아도 계속 땅을 파는 픽셀아트 방치형 게임입니다. 첫 결제 후 12일 만에 매출이 100만 원을 넘었습니다.",
       technologies: ["Go", "React", "TypeScript", "PostgreSQL"],
       image: "/projects/growdrill.png",
     },
