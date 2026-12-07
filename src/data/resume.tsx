@@ -62,7 +62,7 @@ export const DATA = {
       description:
         "탭으로 땅을 파고 엔진을 달면 페이지를 닫아도 계속 땅을 파는 픽셀아트 방치형 게임입니다. 첫 결제 후 12일 만에 매출이 100만 원을 넘었습니다.",
       technologies: ["Go", "React", "TypeScript", "PostgreSQL"],
-      image: "/projects/growdrill.png",
+      image: "/projects/growdrill-stores.png",
     },
     {
       title: "AXI",
