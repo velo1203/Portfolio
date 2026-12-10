@@ -149,7 +149,7 @@ export const DATA = {
   ],
 
   contact: {
-    email: "hokitoki1203@gmail.com",
+    email: "contact@devho.net",
     github: "https://github.com/velo1203",
   },
 
