@@ -14,6 +14,12 @@ export const DATA = {
 
   work: [
     {
+      company: "AAV TACTICS",
+      title: "공동대표",
+      period: "현재",
+      description: "국내 최대 규모의 배구 기업인 AAV의 대표와 동업합니다.",
+    },
+    {
       company: "devho studio",
       title: "대표",
       period: "현재",
