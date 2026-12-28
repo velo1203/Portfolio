@@ -80,15 +80,6 @@ export const DATA = {
       image: "/projects/axi.jpg",
     },
     {
-      title: "BASSI(빠시)",
-      href: "https://bassi.gg",
-      status: "운영 중",
-      description:
-        "자원을 모아 무기와 요새를 만들고 팀원과 함께 좀비로부터 넥서스를 지키는 브라우저 게임입니다.",
-      technologies: ["Three.js", "TypeScript", "Go"],
-      image: "/projects/bassi.jpg",
-    },
-    {
       title: "버그헌터",
       href: "",
       status: "내부 운영 중",
