@@ -7,7 +7,7 @@ export const DATA = {
   url: "https://devho.net",
   title: "심호성 · Portfolio",
   greeting: "안녕하세요 심호성입니다",
-  description: "AI 이전부터 직접 코딩해 온 경험에 AI를 더해 완성도 높은 서비스를 빠르게 만듭니다",
+  description: "AI 시대 이전부터 직접 코딩해 온 경험에 AI를 더해 완성도 높은 서비스를 빠르게 만듭니다",
   icon: "/icon.svg",
   appleIcon: "/apple-icon.png",
   ogImage: "/og/cover.png",
